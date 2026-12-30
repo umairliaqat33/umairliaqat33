@@ -1,131 +1,292 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=220&section=header&text=Umair%20Liaqat&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Flutter%20Developer%20%7C%20Mobile%20App%20Engineer&descAlignY=58&descSize=20" width="100%" alt="Umair Liaqat, Flutter Developer" />
 
-<a href="https://github.com/umairliaqat33">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=13B9FD&center=true&vCenter=true&width=650&lines=Building+scalable+Flutter+apps;Clean+Architecture+%2B+BLoC;Smooth%2C+high-performance+user+experiences;Always+learning.+Always+improving." alt="Building scalable Flutter apps with Clean Architecture and BLoC" />
-</a>
+\<!-- ===================================================== -->
 
-<br/>
+\<!--                    HEADER                             -->
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umair-liaqat-305450228/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umairliaqat552@gmail.com)
-[![Fiverr](https://img.shields.io/badge/Hire_me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/umair552liaqat)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/umairliaqat552)
+\<!-- ===================================================== -->
 
-![Profile Views](https://komarev.com/ghpvc/?username=umairliaqat33&style=flat-square&color=02569B&label=Profile+views)
-![Followers](https://img.shields.io/github/followers/umairliaqat33?style=flat-square&color=13B9FD&label=Followers)
-![Stars](https://img.shields.io/github/stars/umairliaqat33?style=flat-square&color=F7B500&label=Stars)
+\<div align="center">
 
-</div>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Umair%20Liaqat&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Flutter%20%7C%20Node.js%20%7C%20FastAPI&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=Umair%20Liaqat\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&desc=Full-Stack%20Developer%20%7C%20Flutter%20%7C%20Node.js%20%7C%20FastAPI\&descAlignY=58\&descSize=17)" width="100%" />
+
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Scalable+Mobile+Applications;Developing+Reliable+Backend+Systems;Engineering+Cloud-Native+Solutions;Integrating+AI+Into+Real-World+Products;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Building+Scalable+Mobile+Applications;Developing+Reliable+Backend+Systems;Engineering+Cloud-Native+Solutions;Integrating+AI+Into+Real-World+Products;Always+Learning.+Always+Building)." alt="Typing SVG" />
+\</a>
+
+\<br/>\<br/>
+
+\<a href="[https://www.linkedin.com/in/umair-liaqat-305450228/](https://www.linkedin.com/in/umair-liaqat-305450228/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+\<a href="mailto\:umairliaqat552\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+\<a href="[https://github.com/umairliaqat33](https://github.com/umairliaqat33)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+\<a href="[https://instagram.com/umairliaqat552](https://instagram.com/umairliaqat552)">
+\<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=umairliaqat33&label=PROFILE%20VIEWS&color=0e75b6&style=flat-square](https://komarev.com/ghpvc/?username=umairliaqat33\&label=PROFILE%20VIEWS\&color=0e75b6\&style=flat-square)" alt="Profile Views" />
+\<img src="[https://img.shields.io/github/followers/umairliaqat33?label=Followers&style=flat-square&color=blue](https://img.shields.io/github/followers/umairliaqat33?label=Followers\&style=flat-square\&color=blue)" alt="Followers" />
+
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Flutter Developer** with **3+ years of professional experience** building scalable, production-ready mobile applications. I focus on **clean architecture**, **maintainable code**, and **high-performance user experiences**.
+Hey! I'm **Umair Liaqat**, a Full-Stack Developer with **3+ years of professional experience in mobile application development**.
 
-```dart
-class UmairLiaqat extends Developer {
-  final String role = 'Flutter Developer';
-  final String experience = '3+ years';
+I specialize in building scalable cross-platform applications with **Flutter and Dart**, while also developing backend services and APIs using **Node.js and FastAPI**.
 
-  final List<String> principles = [
-    'Clean Architecture',
-    'Maintainable Code',
-    'High Performance',
-  ];
+I enjoy working across the entire software development lifecycle — from application architecture and backend engineering to cloud infrastructure, deployment, and production optimization.
 
-  final List<String> currentFocus = [
-    'Scalable Flutter apps',
-    'Clean Architecture & BLoC patterns',
-    'Node.js + Supabase integrations',
-    'Performance optimization & animations',
-  ];
+### 💡 What I Do
 
-  @override
-  String get motto => 'Always learning. Always improving. 🚀';
-}
-```
+- 📱 Develop cross-platform Android and iOS applications using Flutter.
+- ⚙️ Build backend services and RESTful APIs using Node.js and FastAPI.
+- 🏗️ Implement scalable application architecture and maintainable codebases.
+- 🗄️ Design and integrate relational and NoSQL databases.
+- 🤖 Integrate AI-powered functionality using OpenAI APIs.
+- ☁️ Deploy and manage production applications on AWS.
+- 🔄 Build CI/CD workflows and automate deployment processes.
+- 🔌 Integrate third-party services, payment systems, and real-time communication.
+
+**My philosophy:** Build reliable software, write maintainable code, and continuously improve.
 
 ---
 
-## 🛠️ What I Can Do For You
+## 🛠️ Technical Skills
 
-| 📱 App Development | 🐞 Bug Fixing |
-|:---:|:---:|
-| Cross-platform Android & iOS apps with Flutter | Tracking down crashes, UI glitches and logic errors |
-| **🔌 Backend Integration** | **⚡ Optimization** |
-| Firebase, Supabase, Node.js and REST APIs | Faster screens, smoother animations, cleaner code |
+### 📱 Mobile Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=flutter,dart](https://skillicons.dev/icons?i=flutter,dart)" />
+\</p>
+
+**Technologies & Concepts:**
+
+- Flutter & Dart
+- BLoC / Cubit State Management
+- Clean Architecture
+- REST API Integration
+- Firebase Cloud Messaging
+- Local Storage & SharedPreferences
+- Google Maps & Location Services
+- Native Android & iOS integrations
+
+### ⚙️ Backend Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,python,fastapi,nextjs](https://skillicons.dev/icons?i=nodejs,python,fastapi,nextjs)" />
+\</p>
+
+**Technologies & Concepts:**
+
+- Node.js
+- FastAPI
+- Python
+- Next.js
+- RESTful API Development
+- Authentication & Authorization
+- API Integration
+- Real-time Communication
+- OpenAI API Integration
+
+### 🗄️ Databases & Backend Services
+
+\<p> \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,firebase,supabase](https://skillicons.dev/icons?i=postgres,mongodb,firebase,supabase)" /> \</p>
+
+**Technologies:**
+
+- PostgreSQL
+- MongoDB
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Cloud Messaging
+- Supabase
+- Database Design & Integration
+
+### ☁️ Cloud Infrastructure & DevOps
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=aws,docker,githubactions,github](https://skillicons.dev/icons?i=aws,docker,githubactions,github)" />
+\</p>
+
+**AWS Services & Technologies:**
+
+- Amazon ECS (Fargate)
+- Amazon RDS (PostgreSQL)
+- Amazon S3
+- Amazon CloudFront
+- Amazon ECR
+- Application Load Balancer (ALB)
+- AWS CloudWatch
+- AWS WAF
+- Docker & Containerization
+- GitHub Actions & CI/CD
+- Blue/Green Deployment Strategies
+- Production Monitoring & Infrastructure Management
+
+### 🔌 Third-Party Integrations
+
+\<p>
+\<img src="[https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge\&logo=stripe\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/RevenueCat-FF6B35?style=for-the-badge](https://img.shields.io/badge/RevenueCat-FF6B35?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge\&logo=twilio\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Zoom%20SDK-2D8CFF?style=for-the-badge&logo=zoom&logoColor=white](https://img.shields.io/badge/Zoom%20SDK-2D8CFF?style=for-the-badge\&logo=zoom\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge\&logo=socket.io\&logoColor=white)" />
+\</p>
+
+### 🔧 Development Tools
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio,figma](https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio,figma)" />
+\</p>
+
+**Additional Tools:**
+
+- Xcode
+- Jira
+- Git & GitHub
+- Postman
+- API Testing & Debugging
 
 ---
 
-## 💻 Tech Stack
+## 🚀 Featured Projects
 
-<div align="center">
+### 1. Zenobia — AI-Powered Mobile Platform
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,nodejs,mongodb&theme=dark" alt="Flutter, Dart, Firebase, Supabase, Node.js, MongoDB" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio&theme=dark" alt="Git, GitHub, Postman, VS Code, Android Studio" />
+**A full-stack application combining mobile development, AI integrations, subscription management, and cloud infrastructure.**
 
-<br/><br/>
+**Tech Stack:** Flutter · FastAPI · Next.js · PostgreSQL · Supabase · OpenAI · RevenueCat · AWS
 
-![BLoC](https://img.shields.io/badge/BLoC-4285F4?style=for-the-badge)
-![GetX](https://img.shields.io/badge/GetX-9C27B0?style=for-the-badge)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-000000?style=for-the-badge)
-![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+**Key Contributions:**
 
-</div>
+- Flutter mobile application development.
+- Backend API development and integration using FastAPI.
+- AI-powered features using OpenAI APIs.
+- Subscription management with RevenueCat.
+- Payment integration with Stripe.
+- Supabase integration.
+- Production infrastructure deployment on AWS.
+- Docker-based deployment and GitHub Actions CI/CD.
+- AWS ECS Fargate, RDS, S3, CloudFront and CloudWatch.
+
+### 2. Switch Driver — Delivery & Location-Based Application
+
+**A Flutter-based delivery application focused on real-time location and communication.**
+
+**Tech Stack:** Flutter · Dart · Firebase · Google Maps
+
+**Key Features:**
+
+- Google Maps integration.
+- Live location tracking.
+- Firebase Authentication.
+- Cloud Firestore integration.
+- Firebase Cloud Messaging.
+- Real-time location-related functionality.
+
+### 3. TLS Interpreting App — Communication & Interpretation Platform
+
+**A Flutter application integrating video and audio communication services.**
+
+**Tech Stack:** Flutter · Dart · Zoom SDK · Twilio
+
+**Key Features:**
+
+- Zoom video conferencing integration.
+- Twilio audio communication integration.
+- Offline booking status and actions.
+- Multi-tenant application integration.
+- Third-party SDK integrations.
+
+### 4. Inlancing — Freelance Marketplace Application
+
+**A Flutter mobile application involving API integrations and end-to-end mobile development.**
+
+**Tech Stack:** Flutter · Dart · REST APIs
+
+**Key Contributions:**
+
+- Mobile application development.
+- API integration.
+- Application functionality and UI implementation.
+- Android and iOS store releases.
 
 ---
 
-## 📊 GitHub Analytics
+## 🧠 Engineering Interests
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=umairliaqat33&theme=tokyonight" width="98%" alt="Profile details" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=umairliaqat33&theme=tokyonight" width="49%" alt="Repositories per language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=umairliaqat33&theme=tokyonight" width="49%" alt="GitHub stats" />
-
-<img src="https://streak-stats.demolab.com?user=umairliaqat33&theme=tokyonight&hide_border=true" width="70%" alt="Contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=umairliaqat33&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="Contribution activity graph" />
-
-</div>
+- Scalable Software Architecture
+- Full-Stack Application Development
+- Cloud Infrastructure & AWS
+- AI-Powered Applications
+- API Design & Backend Engineering
+- Mobile Performance Optimization
+- CI/CD & Deployment Automation
+- Real-Time Applications
 
 ---
 
-## 🐍 Contribution Snake
+## 📊 GitHub Statistics
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/umairliaqat33/umairliaqat33/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umairliaqat33/umairliaqat33/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/umairliaqat33/umairliaqat33/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
-  </picture>
-</div>
+\<div align="center">
 
-<!--
-## 🌟 Featured Projects
-Replace REPO_NAME and the descriptions, then delete this comment's opening and closing lines.
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=umairliaqat33&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=umairliaqat33\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />
 
-| Project | What it does | Built with |
-|---|---|---|
-| [REPO_NAME](https://github.com/umairliaqat33/REPO_NAME) | One line about the app | Flutter, BLoC, Firebase |
-| [REPO_NAME](https://github.com/umairliaqat33/REPO_NAME) | One line about the app | Flutter, GetX, Supabase |
--->
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=umairliaqat33&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=umairliaqat33\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+
+\<br/>\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=umairliaqat33&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=umairliaqat33\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" width="70%" />
+
+\</div>
 
 ---
 
-<div align="center">
+## 📈 Contribution Activity
 
-### 🤝 Have an app idea or a bug that won't go away? Let's talk.
+\<div align="center">
 
-⭐ *Check out my repositories and feel free to connect!*
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=umairliaqat33&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=umairliaqat33\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="Contribution Activity" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:13B9FD,100:02569B&height=120&section=footer" width="100%" alt="" />
+\</div>
 
-</div>
+---
+
+## 🌐 Let's Connect
+
+I'm always interested in connecting with developers, collaborating on interesting projects, and exploring opportunities to build impactful software.
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/umair-liaqat-305450228/](https://www.linkedin.com/in/umair-liaqat-305450228/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+\</a>
+
+\<a href="mailto\:umairliaqat552\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+
+\<a href="[https://instagram.com/umairliaqat552](https://instagram.com/umairliaqat552)">
+\<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+**Thanks for visiting my GitHub profile!**
+
+⭐ Feel free to explore my repositories and leave a star if you find something interesting.
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" width="100%" />
+
+\</div>
